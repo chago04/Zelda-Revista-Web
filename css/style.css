@@ -1,0 +1,172 @@
+/* style.css */
+
+/* Estilos generales (para todas las páginas) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #02887d;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- ESTILOS DE LA PORTADA (index.html) --- */
+.contenedor-portada {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+
+    /* --- NUEVO FONDO DE IMAGEN --- */
+    /* El linear-gradient crea una capa oscura transparente sobre la imagen */
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('../images/portada.jpg');
+    
+    /* Asegura que la imagen cubra toda la pantalla sin deformarse */
+    background-size: cover;
+    /* Centra la imagen para que se vea la parte más importante */
+    background-position: center center;
+    /* Evita que se repita como un mosaico */
+    background-repeat: no-repeat;
+    
+    color: white;
+}
+
+
+
+.contenedor-portada button {
+    background-color: #d4af37; /* Dorado Zelda */
+    border: none;
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 250px;
+    transition: transform 0.2s;
+}
+
+.contenedor-portada button:hover {
+    transform: scale(1.05);
+    background-color: #fff;
+    color: #1a1a1a;
+}
+
+/* --- ESTILOS DE LA REVISTA (revista.html) --- */
+.contenedor-revista {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1.titulo-categoria {
+    text-align: center;
+    text-transform: uppercase;
+    border-bottom: 3px solid #d4af37;
+    padding-bottom: 10px;
+
+    color: #f2f4f6;
+}
+
+/* Grid para las tarjetas */
+.grid-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    display: flex;       /* Flexbox para alinear contenido */
+    flex-direction: column; 
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; /* Ajusta la imagen */
+    background-color: #eee;
+}
+
+.tarjeta-info {
+    padding: 15px;
+}
+
+.tarjeta-info h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+.navegacion {
+    margin-bottom: 20px; /* Espacio antes del título */
+}
+
+.boton-volver {
+    display: inline-block; /* Para que respete el padding */
+    text-decoration: none; /* Quita la raya de abajo */
+    background-color: #333; /* Gris oscuro */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px; /* Bordes redondeados */
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background 0.3s;
+    border: 2px solid #333;
+}
+
+.boton-volver:hover {
+    background-color: transparent; /* Fondo transparente al pasar el mouse */
+    color: #333; /* Letra oscura */
+}
+/* --- ZONA DE INTERACCIÓN (Comentarios y Botones) --- */
+.zona-interaccion {
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-top: 1px solid #ddd;
+}
+
+.input-comentario {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    resize: vertical; /* Permite estirar el cuadro */
+    box-sizing: border-box; /* Para que no se salga del padding */
+}
+
+.acciones {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.btn-accion {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: bold;
+    transition: background 0.2s;
+    color: white;
+}
+
+.btn-guardar {
+    background-color: #2ecc71; /* Verde */
+    flex-grow: 1;
+}
+.btn-guardar:hover { background-color: #27ae60; }
+
+.btn-eliminar {
+    background-color: #e74c3c; /* Rojo */
+}
+.btn-eliminar:hover { background-color: #c0392b; }
